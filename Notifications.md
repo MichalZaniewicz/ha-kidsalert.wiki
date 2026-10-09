@@ -19,6 +19,24 @@
 
 The title is **⚠️ KidsAlert** for danger alerts and **KidsAlert** for the rest. Notifications about the same alert replace each other (`tag`) and are grouped together on Android (`group`).
 
+## Pushbullet
+
+[![Open your Home Assistant instance and show the blueprint import dialog with this blueprint pre-filled.](https://my.home-assistant.io/badges/blueprint_import.svg)](https://my.home-assistant.io/redirect/blueprint_import/?blueprint_url=https%3A%2F%2Fgithub.com%2FMichalZaniewicz%2Fha-kidsalert%2Fblob%2Fmain%2Fblueprints%2Fautomation%2Fkidsalert%2Fnotify_pushbullet.yaml)
+
+**KidsAlert - push new alerts to Pushbullet** needs the [Pushbullet integration](https://www.home-assistant.io/integrations/pushbullet/) set up first.
+
+| Input | Default | |
+| --- | --- | --- |
+| KidsAlert event entity | | The *New alert* entity of the entry to follow |
+| Pushbullet notify action | `notify.pushbullet` | The action your Pushbullet integration created |
+| Targets | empty | Comma-separated, e.g. `device/Pixel 9, channel/family, email/me@example.com`. Empty pushes to all your devices |
+| Only danger alerts | off | Skip the alerts KidsAlert didn't mark as a danger |
+| Attach | The alert image | The image, a link, or nothing. Pushbullet can't send both a file and a link in one push |
+| Link | empty | With *A link*: where it points. Empty links the alert on kidsalert.pl, which opens the KidsAlert app on a phone that has it |
+| Text length | 500 | Characters of the alert text; 0 sends the title only |
+
+The push title is **KidsAlert: *alert title***, with ⚠️ in front for danger alerts.
+
 ## Your own automations
 
 Turn a light red when a danger alert goes out:
