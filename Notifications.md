@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/MichalZaniewicz/ha-kidsalert/main/docs/notifications-banner.svg" alt="">
+  <img src="https://raw.githubusercontent.com/MichalZaniewicz/ha-kidsalert/main/docs/notifications-banner.svg?v=0.1.2" alt="">
 </p>
 
 ## The blueprint
