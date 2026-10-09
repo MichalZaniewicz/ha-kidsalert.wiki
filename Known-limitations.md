@@ -1,0 +1,6 @@
+- **Unofficial.** The feed isn't a documented API. If KidsAlert changes it, the integration may stop working until it's updated. Problems show up as unavailable entities and in the log, never as made-up data.
+- **Polling, not push.** The app gets alerts through Firebase push messages, which Home Assistant can't receive without pretending to be a phone. A new alert reaches Home Assistant within one check interval, 10 minutes by default.
+- **Edits aren't re-announced.** If KidsAlert edits an alert after publishing it, the cards show the new text within an hour, but no second event is fired.
+- **At most ten at once.** After a long outage only the ten newest missed alerts are announced.
+- **Two languages.** KidsAlert publishes Polish and English; there is nothing else to choose.
+- **The integration's icon** shows in Home Assistant versions that read icons shipped inside custom integrations. Older versions and HACS show a placeholder.
