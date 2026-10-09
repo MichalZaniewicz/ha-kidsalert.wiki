@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/MichalZaniewicz/ha-kidsalert/main/docs/installation-banner.svg?v=0.1.2" alt="">
+  <img src="https://raw.githubusercontent.com/MichalZaniewicz/ha-kidsalert/main/docs/installation-banner.svg?v=0.1.3" alt="">
 </p>
 
 You need Home Assistant **2025.3 or newer** and [HACS](https://hacs.xyz/).

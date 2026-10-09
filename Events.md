@@ -15,7 +15,8 @@ data:
   config_entry_id: 01J…
   alert_id: 177
   title: "TO NIE JEST CHALLENGE - ale jest gra..."
-  content: "Stanowisko KidsAlert jest jednoznaczne: CHALLENGE NIE MA! …"
+  content: "Stanowisko KidsAlert jest jednoznaczne: CHALLENGE NIE MA!
+…"
   is_danger: true
   is_sensitive: false
   image: https://kidsalert.pl/media/alerts/….jpeg
@@ -28,11 +29,11 @@ data:
 | `config_entry_id` | The entry (language) that saw it |
 | `alert_id` | KidsAlert's id |
 | `title` | Title in the entry's language |
-| `content` | The text without HTML, up to 500 characters |
+| `content` | The whole text without HTML: paragraphs separated by a blank line, list items as •, link addresses kept in brackets |
 | `is_danger`, `is_sensitive` | KidsAlert's flags |
 | `image`, `thumbnail` | Image URLs, or `null` |
 | `sent_at` | When it went out |
 
 ## The event entity
 
-`event.kidsalert_pl_new_alert` carries the same fields as attributes (without `config_entry_id`), and its `event_type` attribute is `danger_alert` or `alert`. In the automation editor, choose **Entity → State** on the event entity, or use the [blueprint](Notifications).
+`event.kidsalert_pl_new_alert` carries the same fields as attributes (without `config_entry_id`), and its `event_type` attribute is `danger_alert` or `alert`. The `content` attribute is available to automations but not written to the history database, so long texts don't grow it. In the automation editor, choose **Entity → State** on the event entity, or use the [blueprint](Notifications).
