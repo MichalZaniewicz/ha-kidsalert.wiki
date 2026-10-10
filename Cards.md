@@ -1,10 +1,12 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/MichalZaniewicz/ha-kidsalert/main/docs/cards-banner.svg?v=0.1.3" alt="">
+  <img src="https://raw.githubusercontent.com/MichalZaniewicz/ha-kidsalert/main/docs/cards-banner.svg?v=0.1.4" alt="">
 </p>
 
 Both cards come with the integration: there is nothing to download from HACS and no dashboard resource to add. Edit a dashboard → **Add card** → search **KidsAlert**. Both have a visual editor and work without any options.
 
-![The two cards](https://raw.githubusercontent.com/MichalZaniewicz/ha-kidsalert/main/docs/images/cards.png?v=0.1.3)
+The integration keeps one small entry among your dashboard resources (Settings → Dashboards → ⋮ → Resources), starting with `/* kidsalert-loader */`. It loads the cards on a dashboard opened while Home Assistant restarts. Leave it there; it goes away when you delete the integration.
+
+![The two cards](https://raw.githubusercontent.com/MichalZaniewicz/ha-kidsalert/main/docs/images/cards.png?v=0.1.4)
 
 <sub>Screenshots show made-up demo alerts.</sub>
 
@@ -46,7 +48,7 @@ The most recent alerts with thumbnails, newest first, danger alerts marked.
 
 Tap any alert in either card to read it:
 
-![Alert details dialog](https://raw.githubusercontent.com/MichalZaniewicz/ha-kidsalert/main/docs/images/dialog.png?v=0.1.3)
+![Alert details dialog](https://raw.githubusercontent.com/MichalZaniewicz/ha-kidsalert/main/docs/images/dialog.png?v=0.1.4)
 
 - The small image opens full size; tap it again to close. A sensitive image is revealed first.
 - A video, when the alert has one, plays from the **▶ Video** button.

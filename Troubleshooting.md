@@ -2,6 +2,10 @@
 
 The cards are added to dashboards when the integration starts. Reload the page in your browser; on the Companion app, clear the frontend cache in its settings. If they're still missing, check that the integration is loaded (Settings → Devices & services → KidsAlert).
 
+## A card shows "Configuration error" after a restart
+
+The dashboard was opened while Home Assistant was starting, before the integration served the cards. Since 0.1.4 the cards appear on their own once Home Assistant has started. If they don't, check that the `/* kidsalert-loader */` entry is still in Settings → Dashboards → ⋮ → Resources; restarting Home Assistant adds it back. If your resources are managed in YAML, the loader can't be added: reload the page once Home Assistant has started.
+
 ## A card says "KidsAlert integration not found"
 
 The integration isn't set up, or the card's `entity` points at a sensor that no longer exists. Open the card editor and pick the *Latest alert* sensor again.
